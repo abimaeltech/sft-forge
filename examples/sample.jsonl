@@ -1,0 +1,24 @@
+{"id":"code-001","domain":"code","messages":[{"role":"system","content":"You write short Python."},{"role":"user","content":"Add two integers."},{"role":"assistant","content":"def add(a, b):\n    return a + b"}]}
+{"id":"code-002","domain":"code","messages":[{"role":"user","content":"Reverse a string s."},{"role":"assistant","content":"s[::-1]"}]}
+{"id":"code-003","domain":"code","messages":[{"role":"user","content":"Check if n is even."},{"role":"assistant","content":"n % 2 == 0"},{"role":"user","content":"And if it is odd?"},{"role":"assistant","content":"n % 2 == 1"}]}
+{"id":"code-004","domain":"code","messages":[{"role":"system","content":"Answer with one expression."},{"role":"user","content":"Length of list xs."},{"role":"assistant","content":"len(xs)"}]}
+{"id":"code-005","domain":"code","messages":[{"role":"user","content":"Get the last item of xs."},{"role":"assistant","content":"xs[-1]"}]}
+{"id":"code-006","domain":"code","messages":[{"role":"user","content":"Make a set from xs."},{"role":"assistant","content":"set(xs)"}]}
+{"id":"math-001","domain":"math","messages":[{"role":"system","content":"You solve arithmetic."},{"role":"user","content":"What is 7 + 5?"},{"role":"assistant","content":"12"}]}
+{"id":"math-002","domain":"math","messages":[{"role":"user","content":"What is 9 * 6?"},{"role":"assistant","content":"54"}]}
+{"id":"math-003","domain":"math","messages":[{"role":"user","content":"What is 15 - 8?"},{"role":"assistant","content":"7"},{"role":"user","content":"And 7 * 3?"},{"role":"assistant","content":"21"}]}
+{"id":"math-004","domain":"math","messages":[{"role":"user","content":"Square of 8?"},{"role":"assistant","content":"64"}]}
+{"id":"math-005","domain":"math","messages":[{"role":"system","content":"Give the number only."},{"role":"user","content":"Half of 18?"},{"role":"assistant","content":"9"}]}
+{"id":"math-006","domain":"math","messages":[{"role":"user","content":"What is 2^5?"},{"role":"assistant","content":"32"}]}
+{"id":"reasoning-001","domain":"reasoning","messages":[{"role":"system","content":"Think, then answer."},{"role":"user","content":"All bloops are razzies. All razzies are lazzies. Are bloops lazzies?"},{"role":"assistant","content":"Yes. Bloops inherit lazziness through razzies."}]}
+{"id":"reasoning-002","domain":"reasoning","messages":[{"role":"user","content":"If it rains, the ground is wet. The ground is wet. Did it rain?"},{"role":"assistant","content":"Not necessarily. Wet ground can have other causes."}]}
+{"id":"reasoning-003","domain":"reasoning","messages":[{"role":"user","content":"A is taller than B. B is taller than C. Who is shortest?"},{"role":"assistant","content":"C"},{"role":"user","content":"Who is tallest?"},{"role":"assistant","content":"A"}]}
+{"id":"reasoning-004","domain":"reasoning","messages":[{"role":"user","content":"Three coins, two fair, one double-headed. You pick a coin and get heads. Fair?"},{"role":"assistant","content":"No. The double-headed coin is more likely."}]}
+{"id":"reasoning-005","domain":"reasoning","messages":[{"role":"system","content":"Answer yes or no with a reason."},{"role":"user","content":"Can a valid argument have a false conclusion?"},{"role":"assistant","content":"No. Validity preserves truth from true premises."}]}
+{"id":"reasoning-006","domain":"reasoning","messages":[{"role":"user","content":"If no cats are dogs, and Milo is a cat, is Milo a dog?"},{"role":"assistant","content":"No."}]}
+{"id":"general-001","domain":"general","messages":[{"role":"system","content":"You are a helpful assistant."},{"role":"user","content":"Say hello."},{"role":"assistant","content":"Hello! How can I help?"}]}
+{"id":"general-002","domain":"general","messages":[{"role":"user","content":"Name the capital of France."},{"role":"assistant","content":"Paris"}]}
+{"id":"general-003","domain":"general","messages":[{"role":"user","content":"What color is the sky on a clear day?"},{"role":"assistant","content":"Blue"},{"role":"user","content":"And at sunset?"},{"role":"assistant","content":"Often orange or red."}]}
+{"id":"general-004","domain":"general","messages":[{"role":"user","content":"Give a synonym for happy."},{"role":"assistant","content":"Joyful"}]}
+{"id":"general-005","domain":"general","messages":[{"role":"system","content":"Keep answers short."},{"role":"user","content":"How many days are in a week?"},{"role":"assistant","content":"Seven"}]}
+{"id":"general-006","domain":"general","messages":[{"role":"user","content":"What planet do humans live on?"},{"role":"assistant","content":"Earth"}]}
